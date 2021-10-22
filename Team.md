@@ -1,7 +1,7 @@
 ## 🤖&nbsp;Team "The HADA"
 
 ### 안녕하세요!! 
-  **_"가치에 열정을 더하다"_**, The HADA 팀입니다 🙏😁 <br> <br> 
+  **_"가치에 열정을 더하다"_**, The HADA 팀입니다 🙏😁 <br> 
 
 
 The HADA는 "**Higher Aims, Develop Again**🔥"의 줄임말로,<br> **'더 높은 목표를 향해, 꾸준히 개발하자'** 라는 팀의 포부를 담았습니다.<br>
