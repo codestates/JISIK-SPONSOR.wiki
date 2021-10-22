@@ -50,16 +50,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/e0730079-b053-4754-ab74-15419b643194/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8C%93%EA%B8%80.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>설정</strong></summary>
-<br>
-<br>
-    <div>프로필</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="600" /></p>
-<br>
-    <div>계정</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="600" /></p>
-</details>
-<details>
 <summary><strong>로그인&회원가입 모달</strong></summary>
 <br>
 <br>
@@ -68,6 +58,16 @@
 <br>
     <div>회원가입 모달</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/225968b9-01f7-4bc4-9aca-946de6d0fba3/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
+</details>
+<details>
+    <summary><strong>설정</strong></summary>
+<br>
+<br>
+    <div>프로필</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="600" /></p>
+<br>
+    <div>계정</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="600" /></p>
 </details>
 <details>
     <summary><strong>404페이지</strong></summary>
