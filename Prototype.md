@@ -10,10 +10,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/8576182a-1cba-48e5-8257-84fd0d713b86/%EC%96%B4%EB%B0%94%EC%9B%83%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>FAQ페이지</strong></summary>
-    <p align="left"><img src="" width="600" /></p>
-</details>
-<details>
     <summary><strong>보더페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/45603309-4b56-4628-b521-9edd42a80e38/%EB%B3%B4%EB%8D%94%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
@@ -76,4 +72,8 @@
 <details>
     <summary><strong>404페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="600" /></p>
+</details>
+<details>
+    <summary><strong>FAQ페이지</strong></summary>
+    <p align="left"><img src="" width="600" /></p>
 </details>
