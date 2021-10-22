@@ -1,4 +1,4 @@
-<h3> &nbsp;🎃 &nbsp;P: HAKUNA-MATATA</h3>
+<h3> &nbsp;🏛 &nbsp;JISIK-SPONSOR</h3>
 <ul>
   <li><a href="https://github.com/codestates/HAKUNA-MATATA/wiki/ABOUT">About</a></li>
   <li><a href="https://github.com/codestates/HAKUNA-MATATA/wiki/Team">Team</a></li>
