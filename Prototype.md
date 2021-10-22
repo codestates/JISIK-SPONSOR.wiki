@@ -59,10 +59,10 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="800" /></p>
 </details>
 <details>
-    <summary><strong>404페이지</strong></summary>
+    <summary><strong>404 페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="800" /></p>
 </details>
 <details>
-    <summary><strong>FAQ페이지</strong></summary>
+    <summary><strong>FAQ 페이지</strong></summary>
     <p align="left"><img src="" width="800" /></p>
 </details>
