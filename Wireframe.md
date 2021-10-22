@@ -1,9 +1,9 @@
 <details>
-    <summary><strong>랜딩페이지</strong></summary>
+    <summary><strong>메인페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/479b29dd-3d1f-4f3c-92a1-6f56d2866121/%EB%9E%9C%EB%94%A9%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>어바웃페이지</strong></summary>
+    <summary><strong>서비스 소개</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/f02aa5ff-75d5-4a92-8c35-0f70861a708d/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-10-22%2021-05-26.png" width="600" /></p>
 </details>
 <details>
