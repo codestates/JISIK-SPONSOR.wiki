@@ -10,7 +10,7 @@
   <li><a href="#">DB Schema</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Wireframe">Wireframe</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Prototype">Prototype</a></li>
-  <li><a href="#">FlowChart</a></li>
+  <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/FlowChart">FlowChart</a></li>
   <li><a href="#">API Doc</a></li>
 </ul>
 <h3> &nbsp;🧩 &nbsp;Reference</h3>
