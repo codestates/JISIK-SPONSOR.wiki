@@ -33,9 +33,9 @@
 <summary><strong>로그인 & 회원가입 모달</strong></summary>
 <br>
     <div><strong># 로그인 모달</strong></div>
-    <p align="left"><img src="https://user-images.githubusercontent.com/77230980/138482836-874ad8e2-1749-4bc1-b957-a8d7713816da.png" width="360" /></p>
+    <p align="left"><img src="https://user-images.githubusercontent.com/77230980/138485253-05a8d43d-0a3e-4af2-8395-2a0d3c2df591.png" width="500" /></p>
     <div><strong># 회원가입 모달</strong></div>
-    <p align="left"><img src="https://user-images.githubusercontent.com/77230980/138482998-02602878-d6c5-4f70-b973-ef2f1dd50097.png" width="360" /></p>
+    <p align="left"><img src="https://user-images.githubusercontent.com/77230980/138485322-dfe71cf6-c6aa-4b48-ad6a-c7878ba8e5e7.png" width="500" /></p>
 </details>
 <details>
 <summary><strong>마이 페이지</strong></summary>
