@@ -7,10 +7,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/f02aa5ff-75d5-4a92-8c35-0f70861a708d/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-10-22%2021-05-26.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>FAQ페이지</strong></summary>
-    <p align="left"><img src="" width="600" /></p>
-</details>
-<details>
     <summary><strong>보더페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/0de0c3e3-6425-45f9-bd14-1c8c650443af/%EB%B3%B4%EB%8D%94%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
@@ -56,4 +52,8 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/544b1d8b-41e8-4290-86b2-49e5a665551c/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9E%91%EC%84%B1(%EC%86%8C).png" width="600" /></p>
     <div>팀 소개</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/e51328b5-4aea-4ac7-a668-ee814b184e69/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9E%91%EC%84%B1(%ED%8C%80).png" width="600" /></p>
+</details>
+<details>
+    <summary><strong>FAQ페이지</strong></summary>
+    <p align="left"><img src="" width="600" /></p>
 </details>
