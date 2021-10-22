@@ -6,7 +6,7 @@
 </ul>
 <h3> &nbsp;🎨 &nbsp;Software Requirement</h3>
 <ul>
-  <li><a href="https://github.com/codestates/HAKUNA-MATATA/wiki/Requirement">Requirement</a></li>
+  <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Requirement">Requirement</a></li>
   <li><a href="https://github.com/codestates/HAKUNA-MATATA/wiki/DB-Schema">DB Schema</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Wireframe">Wireframe</a></li>
   <li><a href="https://github.com/codestates/HAKUNA-MATATA/wiki/Component-Design">Component Design</a></li>
