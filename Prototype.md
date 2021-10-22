@@ -2,11 +2,11 @@
 [JISIK-SPONSOR Prototype Preview](https://www.figma.com/proto/owmajg3Cz93krTJv12ptKI/%EB%8D%94%ED%95%98%EB%8B%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8---%EC%A7%80%EC%8B%9D-%EC%8A%A4%ED%8F%B0%EC%84%9C---%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-%EC%B5%9C%EC%A2%85?scaling=min-zoom&page-id=0%3A1&starting-point-node-id=2%3A2054&show-proto-sidebar=1&node-id=2%3A2998)
 ## Protype Overview
 <details>
-    <summary><strong>랜딩페이지</strong></summary>
+    <summary><strong>메인 페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ac3aef41-0cfd-48e7-a53a-3a83f93b9e01/%EB%9E%9C%EB%94%A9%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>어바웃페이지</strong></summary>
+    <summary><strong>서비스소개</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/8576182a-1cba-48e5-8257-84fd0d713b86/%EC%96%B4%EB%B0%94%EC%9B%83%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
