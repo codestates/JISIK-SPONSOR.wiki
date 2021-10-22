@@ -14,36 +14,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/45603309-4b56-4628-b521-9edd42a80e38/%EB%B3%B4%EB%8D%94%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>프로젝트 상세보기 페이지</strong></summary>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da8886b3-0369-46ca-a002-678796a55d22/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
-</details>
-<details>
-<summary><strong>마이페이지</strong></summary>
-<br>
-<br>
-    <div>나의 프로젝트</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/a20df1d7-6e21-42fb-969b-4998bab1e41e/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%98%EC%9D%98%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.png" width="600" /></p>
-<br>
-    <div>후원한 프로젝트</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/98b481f1-7abc-4548-8150-06c80986add6/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%9B%84%EC%9B%90%ED%95%9C%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.png" width="600" /></p>
-<br>
-    <div>즐겨찾기</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/711b82c8-639e-4ef2-94e2-b1388bf33f01/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0.png" width="600" /></p>
-<br>
-    <div>내가 쓴 댓글</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/e0730079-b053-4754-ab74-15419b643194/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8C%93%EA%B8%80.png" width="600" /></p>
-</details>
-<details>
-    <summary><strong>설정</strong></summary>
-<br>
-<br>
-    <div>프로필</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="600" /></p>
-<br>
-    <div>계정</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="600" /></p>
-</details>
-<details>
     <summary><strong>프로젝트 작성</strong></summary>
 <br>
 <br>
@@ -72,6 +42,36 @@
 <details>
     <summary><strong>404페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="600" /></p>
+</details>
+<details>
+    <summary><strong>프로젝트 상세보기 페이지</strong></summary>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da8886b3-0369-46ca-a002-678796a55d22/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
+</details>
+<details>
+<summary><strong>마이페이지</strong></summary>
+<br>
+<br>
+    <div>나의 프로젝트</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/a20df1d7-6e21-42fb-969b-4998bab1e41e/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%98%EC%9D%98%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.png" width="600" /></p>
+<br>
+    <div>후원한 프로젝트</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/98b481f1-7abc-4548-8150-06c80986add6/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%9B%84%EC%9B%90%ED%95%9C%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.png" width="600" /></p>
+<br>
+    <div>즐겨찾기</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/711b82c8-639e-4ef2-94e2-b1388bf33f01/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0.png" width="600" /></p>
+<br>
+    <div>내가 쓴 댓글</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/e0730079-b053-4754-ab74-15419b643194/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8C%93%EA%B8%80.png" width="600" /></p>
+</details>
+<details>
+    <summary><strong>설정</strong></summary>
+<br>
+<br>
+    <div>프로필</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="600" /></p>
+<br>
+    <div>계정</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="600" /></p>
 </details>
 <details>
     <summary><strong>FAQ페이지</strong></summary>
