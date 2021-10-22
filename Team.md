@@ -2,7 +2,9 @@
 
 ### 안녕하세요!! 
   **_"가치에 열정을 더하다"_**, The HADA 팀입니다 🙏😁 <br> <br> 
-    The HADA는 "**Higher Aims, Develop Again**🔥"의 줄임말로,<br> **'더 높은 목표를 향해, 꾸준히 개발하자'** 라는 팀의 포부를 담았습니다.<br>
+
+
+The HADA는 "**Higher Aims, Develop Again**🔥"의 줄임말로,<br> **'더 높은 목표를 향해, 꾸준히 개발하자'** 라는 팀의 포부를 담았습니다.<br>
    <br> 저희 팀은 기술의 진보가 각 사회와 개인에게 가져오는 새로운 가치와 파급력에 큰 관심을 가지고,<br> 기술을 통해 세상에 선한 영향력을 전하기위해 열심히 노력하고 있습니다.&nbsp; 🐣 ---> 🐓 ---> 🐉 <br>
    <br> 저희 팀의 앞으로의 걸음들을 지켜봐주시고, 많은 격려 부탁드립니다🙇‍♂️ 
 
@@ -12,6 +14,9 @@
 
 
 ## 🌱&nbsp;Team Member
+
+<br>
+<p align="left"><img src="https://user-images.githubusercontent.com/83806948/138426703-c9378129-e24e-49b4-b416-c6f0d77fea42.png" width="500"><p> 
 
 - 🐣&nbsp; 태웅
     - Role: Team Leader
