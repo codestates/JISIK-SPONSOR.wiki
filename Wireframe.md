@@ -31,7 +31,7 @@
     <div>후원한 프로젝트</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/0887e743-f182-4ba5-9273-0a034c0fd186/%EB%A7%88%EC%9D%B4(%ED%9B%84%EC%9B%90).png" width="600" /></p>
     <div>즐겨찾기</div>
-    <p align="left"><img src="" width="600" /></p>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/8b0e87d1-e860-42e6-9f4d-90fbdf6a3101/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-10-22%2020-57-28.png" width="600" /></p>
     <div>내가 쓴 댓글</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/42042e9c-519e-43ab-a1ff-97532bb4f47f/%EB%A7%88%EC%9D%B4(%EB%8C%93%EA%B8%80).png" width="600" /></p>
 </details>
