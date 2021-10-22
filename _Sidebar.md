@@ -7,7 +7,7 @@
 <h3> &nbsp;🎨 &nbsp;Software Requirement</h3>
 <ul>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Requirement">Requirement</a></li>
-  <li><a href="#">DB Schema</a></li>
+  <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/DB-Schema">DB Schema</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Wireframe">Wireframe</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Prototype">Prototype</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/FlowChart">FlowChart</a></li>
