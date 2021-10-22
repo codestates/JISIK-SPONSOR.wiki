@@ -30,20 +30,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/f100c1bf-5031-4264-b5b9-d69fb4e6ffa0/%EC%9E%91%EC%84%B1(%ED%8C%80%EC%86%8C%EA%B0%9C).png" width="600" /></p>
 </details>
 <details>
-<summary><strong>로그인&회원가입 모달</strong></summary>
-<br>
-<br>
-    <div>로그인 모달</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/09c45324-69de-452e-babd-0a665deac9b3/%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
-<br>
-    <div>회원가입 모달</div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/225968b9-01f7-4bc4-9aca-946de6d0fba3/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
-</details>
-<details>
-    <summary><strong>404페이지</strong></summary>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="600" /></p>
-</details>
-<details>
     <summary><strong>프로젝트 상세보기 페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da8886b3-0369-46ca-a002-678796a55d22/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
@@ -72,6 +58,20 @@
 <br>
     <div>계정</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="600" /></p>
+</details>
+<details>
+<summary><strong>로그인&회원가입 모달</strong></summary>
+<br>
+<br>
+    <div>로그인 모달</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/09c45324-69de-452e-babd-0a665deac9b3/%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
+<br>
+    <div>회원가입 모달</div>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/225968b9-01f7-4bc4-9aca-946de6d0fba3/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
+</details>
+<details>
+    <summary><strong>404페이지</strong></summary>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="600" /></p>
 </details>
 <details>
     <summary><strong>FAQ페이지</strong></summary>
