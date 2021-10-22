@@ -1,12 +1,7 @@
 
 ## Project HAKUNA-MATATA
 
-***하쿠나마타타(Hakuna Matata)**: 스와힐리어로 _"문제없어"_ _"모든 것이 잘 될거야"_ 라는 뜻을 가진 긍정과 격려의 말. 
-  
-
-  
-
-
+***하쿠나마타타(Hakuna Matata)**: 스와힐리어로 _"문제없어"_ _"모든 것이 잘 될거야"_ 라는 뜻을 가진 긍정과 격려의 말.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/83806948/138330205-aecf6d67-771e-491b-b1a6-29c7165c5319.png" width="600"><p>
 
