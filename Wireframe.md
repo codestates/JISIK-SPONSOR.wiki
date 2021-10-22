@@ -28,10 +28,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/fc8ac22b-9999-4ea8-a309-006bc47d4b9b/%EC%83%81%EC%84%B8%EB%B3%B4.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>로그인&회원가입 모달</strong></summary>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/bd829739-c70b-4234-a688-783f881329fe/%EB%A1%9C,%ED%9A%8C%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
-</details>
-<details>
 <summary><strong>마이페이지</strong></summary>
 <br>
 <br>
@@ -44,6 +40,11 @@
     <div>내가 쓴 댓글</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/42042e9c-519e-43ab-a1ff-97532bb4f47f/%EB%A7%88%EC%9D%B4(%EB%8C%93%EA%B8%80).png" width="600" /></p>
 </details>
+<details>
+    <summary><strong>로그인&회원가입 모달</strong></summary>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/bd829739-c70b-4234-a688-783f881329fe/%EB%A1%9C,%ED%9A%8C%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
+</details>
+
 <details>
     <summary><strong>설정</strong></summary>
 <br>
