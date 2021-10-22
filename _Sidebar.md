@@ -2,7 +2,7 @@
 <ul>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/ABOUT">About</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Team">Team</a></li>
-  <li><a href="https://github.com/codestates/HAKUNA-MATATA/wiki/TEAM-RULE">Team Rule</a></li>
+  <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Team-Rule">Team Rule</a></li>
 </ul>
 <h3> &nbsp;🎨 &nbsp;Software Requirement</h3>
 <ul>
