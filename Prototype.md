@@ -70,3 +70,7 @@
     <div>팀 소개</div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/f100c1bf-5031-4264-b5b9-d69fb4e6ffa0/%EC%9E%91%EC%84%B1(%ED%8C%80%EC%86%8C%EA%B0%9C).png" width="600" /></p>
 </details>
+<details>
+    <summary><strong>404페이지</strong></summary>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="600" /></p>
+</details>
