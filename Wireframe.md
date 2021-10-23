@@ -11,7 +11,7 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/0de0c3e3-6425-45f9-bd14-1c8c650443af/%EB%B3%B4%EB%8D%94%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>프로젝트 상세 보기 페이지</strong></summary>
+    <summary><strong>프로젝트 상세보기 페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/fc8ac22b-9999-4ea8-a309-006bc47d4b9b/%EC%83%81%EC%84%B8%EB%B3%B4.png" width="600" /></p>
 </details>
 <details>
@@ -31,7 +31,7 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/bd829739-c70b-4234-a688-783f881329fe/%EB%A1%9C,%ED%9A%8C%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
 </details>
 <details>
-<summary><strong>마이 페이지</strong></summary>
+<summary><strong>마이페이지</strong></summary>
 <br>
     <div><strong># 나의 프로젝트</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/c9fb1a38-6c58-4454-b2fb-aee3a40bbed2/%EB%A7%88%EC%9D%B4(%EB%82%98%EC%9D%98%ED%94%84%EC%A0%9D).png" width="600" /></p>
@@ -45,9 +45,9 @@
 <details>
     <summary><strong>프로필 & 계정 설정 페이지</strong></summary>
 <br>
-    <div><strong># 프로필 설정</strong></div>
+    <div><strong># 프로필</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/545cc07f-757d-43c7-a0ce-628efce1eb31/%EC%84%A4%EC%A0%95(%ED%94%84%EB%A1%9C%ED%95%84).png" width="600" /></p>
-    <div><strong># 계정 설정</strong></div>
+    <div><strong># 계정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da3f2aa5-c160-4827-84fa-d636941cb24c/%EC%84%A4%EC%A0%95(%EA%B3%84%EC%A0%95).png" width="600" /></p>
 </details>
 <details>
