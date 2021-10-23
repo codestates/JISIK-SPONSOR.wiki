@@ -4,7 +4,7 @@
 
 ---
 
-- ### Landing Page
+- ### Main Page
     - 로고 및 서비스명
     - Hero section Slider 구현
     - Header 구현
