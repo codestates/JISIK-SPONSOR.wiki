@@ -114,7 +114,6 @@
 - Login/Signup Modal
     - 회원가입 인증 메일 발송
     - Oauth(구글, 카카오) 로그인 & 로그아웃
-
 - Board Page
     - 키워드 검색
     - 필터링
