@@ -52,10 +52,10 @@
 <details>
     <summary><strong>프로필 & 계정 설정 페이지</strong></summary>
 <br>
-    <div><strong># 프로필</strong></div>
+    <div><strong># 프로필 설정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="800" /></p>
 <br>
-    <div><strong># 계정</strong></div>
+    <div><strong># 계정 설정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="800" /></p>
 </details>
 <details>
