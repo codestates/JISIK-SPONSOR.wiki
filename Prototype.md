@@ -14,7 +14,7 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/45603309-4b56-4628-b521-9edd42a80e38/%EB%B3%B4%EB%8D%94%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="800" /></p>
 </details>
 <details>
-    <summary><strong>프로젝트 상세 보기 페이지</strong></summary>
+    <summary><strong>프로젝트 상세보기 페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da8886b3-0369-46ca-a002-678796a55d22/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="800" /></p>
 </details>
 <details>
