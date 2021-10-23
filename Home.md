@@ -31,13 +31,8 @@ _국내 최초 연구지식 크라우드 펀딩 플랫폼,_ <br>
 
 <br> 
 
-## 🎁 &nbsp;지식스폰서의 특별함을 _세 가지_ 로 정리해봤어요
+## 🎁 &nbsp;무엇이 지식스폰서를 특별하게 만들까요?
 
-&nbsp;&nbsp;🏛 &nbsp; 꼭 대학에 가야 연구할 수 있나요? <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;지식스폰서에서는 풍성한 지적호기심, 타당한 연구가설, 그리고 하고자하는 의지만 있다면 <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;누구나 나이, 학력, 경력과 무관하게 자신의 아이디어를 세상에 알리고 실현시킬 수 있습니다. <br><br> 
-&nbsp;&nbsp;💨 &nbsp; 간단하고 빠른 프로젝트 올리기 <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;지식스폰서는 '연구지식'에만 특화된 크라우드 펀딩 플랫폼으로, <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;기존 서비스의 복잡한 절차와 번거로움을 덜어내고 자체적인 템플릿 개발을 통해 간단하고 빠르게 자신의 프로젝트를 올릴 수 있어요. <br><br> 
-&nbsp;&nbsp;☕️ &nbsp; 커피 한 잔 가격으로 O.K <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;지식스폰서에서는 커피 한 잔 가격만으로도 의미있고 흥미로운 프로젝트에 참여하고, 연구자와 교류하며 연구 결과를 받아볼 수 있어요.
+<br> 
+
+<p align="left"><img src="https://user-images.githubusercontent.com/83806948/138544792-cc4f0291-ce2d-4afb-9481-22b639485214.png" width="600"><p>
