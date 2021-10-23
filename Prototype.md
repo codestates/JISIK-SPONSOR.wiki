@@ -50,7 +50,7 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/e0730079-b053-4754-ab74-15419b643194/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8C%93%EA%B8%80.png" width="800" /></p>
 </details>
 <details>
-    <summary><strong>설정 페이지</strong></summary>
+    <summary><strong>프로필 & 계정 설정 페이지</strong></summary>
 <br>
     <div><strong># 프로필</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="800" /></p>
