@@ -38,7 +38,7 @@
     <p align="left"><img src="https://user-images.githubusercontent.com/77230980/138485322-dfe71cf6-c6aa-4b48-ad6a-c7878ba8e5e7.png" width="500" /></p>
 </details>
 <details>
-<summary><strong>마이 페이지</strong></summary>
+<summary><strong>마이페이지</strong></summary>
 <br>
     <div><strong># 나의 프로젝트</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/a20df1d7-6e21-42fb-969b-4998bab1e41e/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%82%98%EC%9D%98%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8.png" width="800" /></p>
@@ -52,10 +52,10 @@
 <details>
     <summary><strong>프로필 & 계정 설정 페이지</strong></summary>
 <br>
-    <div><strong># 프로필 설정</strong></div>
+    <div><strong># 프로필</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/d988c9ec-02a3-414f-be71-e7667c1e040e/%EC%84%A4%EC%A0%95-%ED%94%84%EB%A1%9C%ED%95%84.png" width="800" /></p>
 <br>
-    <div><strong># 계정 설정</strong></div>
+    <div><strong># 계정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/877c890f-68ba-42c0-82fe-66044ec73978/%EC%84%A4%EC%A0%95-%EA%B3%84%EC%A0%95.png" width="800" /></p>
 </details>
 <details>
