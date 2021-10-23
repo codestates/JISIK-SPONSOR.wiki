@@ -11,6 +11,10 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/0de0c3e3-6425-45f9-bd14-1c8c650443af/%EB%B3%B4%EB%8D%94%ED%8E%98%EC%9D%B4%EC%A7%80.png" width="600" /></p>
 </details>
 <details>
+    <summary><strong>프로젝트 상세 보기 페이지</strong></summary>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/fc8ac22b-9999-4ea8-a309-006bc47d4b9b/%EC%83%81%EC%84%B8%EB%B3%B4.png" width="600" /></p>
+</details>
+<details>
     <summary><strong>프로젝트 작성 페이지</strong></summary>
 <br>
     <div><strong># 기본 정보</strong></div>
@@ -23,8 +27,8 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/e51328b5-4aea-4ac7-a668-ee814b184e69/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9E%91%EC%84%B1(%ED%8C%80).png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>프로젝트 상세 보기 페이지</strong></summary>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/fc8ac22b-9999-4ea8-a309-006bc47d4b9b/%EC%83%81%EC%84%B8%EB%B3%B4.png" width="600" /></p>
+    <summary><strong>로그인 & 회원가입 모달</strong></summary>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/bd829739-c70b-4234-a688-783f881329fe/%EB%A1%9C,%ED%9A%8C%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
 </details>
 <details>
 <summary><strong>마이 페이지</strong></summary>
@@ -37,10 +41,6 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/8b0e87d1-e860-42e6-9f4d-90fbdf6a3101/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-10-22%2020-57-28.png" width="600" /></p>
     <div><strong># 내가 쓴 댓글</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/42042e9c-519e-43ab-a1ff-97532bb4f47f/%EB%A7%88%EC%9D%B4(%EB%8C%93%EA%B8%80).png" width="600" /></p>
-</details>
-<details>
-    <summary><strong>로그인 & 회원가입 모달</strong></summary>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/bd829739-c70b-4234-a688-783f881329fe/%EB%A1%9C,%ED%9A%8C%20%EB%AA%A8%EB%8B%AC.png" width="600" /></p>
 </details>
 <details>
     <summary><strong>설정 페이지</strong></summary>
