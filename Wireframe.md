@@ -43,11 +43,11 @@
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/42042e9c-519e-43ab-a1ff-97532bb4f47f/%EB%A7%88%EC%9D%B4(%EB%8C%93%EA%B8%80).png" width="600" /></p>
 </details>
 <details>
-    <summary><strong>설정 페이지</strong></summary>
+    <summary><strong>프로필 & 계정 설정 페이지</strong></summary>
 <br>
-    <div><strong># 프로필</strong></div>
+    <div><strong># 프로필 설정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/545cc07f-757d-43c7-a0ce-628efce1eb31/%EC%84%A4%EC%A0%95(%ED%94%84%EB%A1%9C%ED%95%84).png" width="600" /></p>
-    <div><strong># 계정</strong></div>
+    <div><strong># 계정 설정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da3f2aa5-c160-4827-84fa-d636941cb24c/%EC%84%A4%EC%A0%95(%EA%B3%84%EC%A0%95).png" width="600" /></p>
 </details>
 <details>
