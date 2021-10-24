@@ -1,1 +1,1 @@
-# DB Schema 페이지입니다.
+![DB schema Img](https://images.velog.io/images/blackdavil01/post/0b140bdc-b342-43ce-a2c9-04fad3b1fd12/db%EC%8A%A4%ED%82%A4%EB%A7%88.png)
