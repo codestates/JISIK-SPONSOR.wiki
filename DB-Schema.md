@@ -1,1 +1,1 @@
-![DB schema Img](https://images.velog.io/images/blackdavil01/post/0b140bdc-b342-43ce-a2c9-04fad3b1fd12/db%EC%8A%A4%ED%82%A4%EB%A7%88.png)
+![DB schema Img](https://user-images.githubusercontent.com/77230980/138946081-57dd2fba-c7ca-4f79-b1a0-9dfb13af0cee.png)
