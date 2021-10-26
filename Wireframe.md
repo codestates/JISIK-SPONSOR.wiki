@@ -18,7 +18,7 @@
     <summary><strong>프로젝트 작성 페이지</strong></summary>
 <br>
     <div><strong># 기본 정보</strong></div>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/6d734eb7-b320-468c-b3f3-6c2bb115a329/%ED%94%84%EC%9E%91(%EA%B8%B0%EB%B3%B8).png" width="600" /></p>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/4300dce2-5d03-48a8-914e-c7e046df3139/%5BProject%20unknown%5D%20Untitled.png" width="600" /></p>
     <div><strong># 예산 정보</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/bc9795ce-b7a8-46d9-963b-83d335e93ed1/%ED%94%84%EC%9E%91(%EC%98%88%EC%82%B0).png" width="600" /></p>
     <div><strong># 상세 내용</strong></div>
