@@ -4,7 +4,7 @@
 </details>
 <details>
     <summary><strong>서비스 소개 페이지</strong></summary>
-    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/f02aa5ff-75d5-4a92-8c35-0f70861a708d/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7,%202021-10-22%2021-05-26.png" width="600" /></p>
+    <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/799452ab-6d23-442c-bdfd-0b07df87a8c2/%5BCopy%20of%20Project%20Unknown%5D%20Untitled.png" width="600" /></p>
 </details>
 <details>
     <summary><strong>모든 프로젝트 보기 페이지</strong></summary>
