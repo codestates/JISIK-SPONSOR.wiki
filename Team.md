@@ -14,24 +14,36 @@ The HADA는 "**Higher Aims, Develop Again**🔥"의 줄임말로,<br> **'더 높
 
 <br>
 
-<p align="left"><img src="https://user-images.githubusercontent.com/83806948/138426703-c9378129-e24e-49b4-b416-c6f0d77fea42.png" width="500"><p> 
+<p align="left"><img src="https://user-images.githubusercontent.com/77230980/141833313-62068696-40ea-472d-95fa-1a62233eef09.png" width="800"><p> 
 
-- 🐣&nbsp; **태웅**
-    - Role: Team Leader
-    - Position: Front-end
-    - About: 끈기와 꾸준함으로 계속 성장하는 병아리 개발자. 기술을 통해 선한 가치를 세상에 전하고 싶습니다 📡
+### 🐣&nbsp; **태웅**
 
-- 🦄&nbsp; **성진**
-    - Role: Team member
-    - Position: Front-end
-    - About: 말처럼 목표를 향해 끝까지 질주하는 개발자. 끊임없이 배움을 갈구하는 사람이 되겠습니다! 🏃 
+- Role: Team Leader
+- Position: Front-end
+- Github: [LuckyTW](https://github.com/LuckyTW)
+- Email: skqkstjr2@gmail.com
+- About: 끈기와 꾸준함으로 계속 성장하는 병아리 개발자. 기술을 통해 선한 가치를 세상에 전하고 싶습니다. 📡
 
-- 🐬&nbsp; **동현**
-    - Role: Team member
-    - Position: Front-end
-    - About: 전세계를 누비는 물고기처럼, 세상 모든 사람들에게 이로운 서비스를 전달하고 싶습니다 🐬
+### 🦄&nbsp; **성진**
 
-- 🦉&nbsp; **하나**
-    - Role: Team member
-    - Position: Back-end
-    - About: 주어진 상황에서 최선을 다해 최선의 해결책을 찾으려고 노력하는 개발자. 꾸준한 실천으로 세상을 향해 비상하고 싶습니다 🦅 
+- Role: Team member
+- Position: Front-end
+- Github: [seongjinpark1](https://github.com/seongjinpark1)
+- Email: blackdavil015@gmail.com
+- About: 말처럼 목표를 향해 끝까지 질주하는 개발자. 끊임없이 배움을 갈구하는 사람이 되겠습니다! 🏃
+
+### 🐬&nbsp; **동현**
+
+- Role: Team member
+- Position: Front-end
+- Github: [Built1994](https://github.com/Built1994)
+- Email: donghyun7148@gmail.com
+- About: 전세계를 누비는 물고기처럼, 세상 모든 사람들에게 이로운 서비스를 전달하고 싶습니다. 🐬
+
+### 🦉&nbsp; **하나**
+
+- Role: Team member
+- Position: Back-end
+- Github: [hanamon](https://github.com/hanamon)
+- Email: devparkhana@gmail.com
+- About: 주어진 상황에서 최선을 다해 최선의 해결책을 찾으려고 노력하는 개발자. 꾸준한 실천으로 세상을 향해 비상하고 싶습니다. 🦅
