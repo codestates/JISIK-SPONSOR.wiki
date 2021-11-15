@@ -1,4 +1,4 @@
 ### Client
-![2021_Final_Project_Flowchart](https://images.velog.io/images/blackdavil01/post/c823d348-dc00-4225-a60b-e5519e188b3a/Final_FlowChart%20(1).jpg)
+![JISIK-SPONSOR-FlowChart](https://user-images.githubusercontent.com/77230980/141832920-962ffab8-2ffc-4cf3-b49d-6ba5092a6961.jpg)
 
 ### Server
