@@ -62,7 +62,3 @@
     <summary><strong>404 페이지</strong></summary>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/ec3f5f49-2d3c-4805-baee-88269a4e784a/404.png" width="800" /></p>
 </details>
-<details>
-    <summary><strong>FAQ 페이지</strong></summary>
-    <p align="left"><img src="" width="800" /></p>
-</details>
