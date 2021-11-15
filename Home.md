@@ -1,8 +1,13 @@
-> ### **"잠재력 있는 연구와 잠재적인 지지자를 연결합니다"**
 <br>
 
-_국내 최초 연구지식 크라우드 펀딩 플랫폼,_ <br> 
-### 지식스폰서를 소개합니다 🎉
+> ### **"잠재력 있는 연구와 잠재적인 지지자를 연결합니다"**
+
+<br>
+
+_국내 최초 연구지식 크라우드 펀딩 플랫폼_
+
+### 지식스폰서를 소개합니다! 🎉
+[**👉 지식스폰서 바로가기**](https://jisiksponsor.com)
 
 <p align="left"><a href="https://jisiksponsor.com" target="_blank" art="지식스폰서 바로가기"><img src="https://user-images.githubusercontent.com/77230980/138565043-b908756e-8460-454c-9001-dad04487c069.png" width="720"><a><p>
 
