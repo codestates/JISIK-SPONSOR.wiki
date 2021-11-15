@@ -50,7 +50,3 @@
     <div><strong># 계정</strong></div>
     <p align="left"><img src="https://images.velog.io/images/blackdavil01/post/da3f2aa5-c160-4827-84fa-d636941cb24c/%EC%84%A4%EC%A0%95(%EA%B3%84%EC%A0%95).png" width="600" /></p>
 </details>
-<details>
-    <summary><strong>FAQ 페이지</strong></summary>
-    <p align="left"><img src="" width="600" /></p>
-</details>
