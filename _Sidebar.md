@@ -1,4 +1,4 @@
-<h3> &nbsp;🏛 &nbsp;JISIK-SPONSOR</h3>
+<h3> &nbsp;⚗️ &nbsp;JISIK-SPONSOR</h3>
 <ul>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/">About</a></li>
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/Team">Team</a></li>
