@@ -13,4 +13,3 @@
   <li><a href="https://github.com/codestates/JISIK-SPONSOR/wiki/DB-Schema">DB Schema</a></li>
   <li><a href="https://hanamon.gitbook.io/jisiksponsor/">API Docs</a></li>
 </ul>
-<h3> &nbsp;🧩 &nbsp;Reference</h3>
