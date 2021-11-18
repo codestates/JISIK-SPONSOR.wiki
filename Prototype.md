@@ -1,10 +1,10 @@
-## Link - Protoype Flow
+## Flow Preview
 [JISIK-SPONSOR Protoype Preview](https://www.figma.com/file/owmajg3Cz93krTJv12ptKI/%EB%8D%94%ED%95%98%EB%8B%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%80%EC%8B%9D%EC%8A%A4%ED%8F%B0%EC%84%9C-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-%EC%B5%9C%EC%A2%85)
 
-## Link - Protoype Figma
+## Figma Link
 [JISIK-SPONSOR Protoype Figma](https://www.figma.com/file/owmajg3Cz93krTJv12ptKI?embed_host=notion&kind=&viewer=1)
 
-## Protoype Overview
+## Overview
 <details>
 <br>
     <summary><strong>메인 페이지</strong></summary>
